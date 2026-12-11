@@ -105,7 +105,8 @@ export default function Footer() {
           <p className="text-xs text-slate-500">
             © 2026 The Blockchain Library. Open knowledge for the decentralized world.
           </p>
-          <div className="flex items-center gap-5 text-xs text-slate-500">
+          <div className="flex flex-wrap justify-center items-center gap-x-5 gap-y-3 text-xs text-slate-500">
+            <Link to="/accessibility" className="text-slate-200 underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Accessibility</Link>
             <Link to="/privacy" className="hover:text-slate-300">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-slate-300">Terms &amp; Conditions</Link>
             <Link to="/cookies" className="hover:text-slate-300">Cookie Policy</Link>
