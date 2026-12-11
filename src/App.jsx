@@ -9,6 +9,7 @@ import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
 import Layout from '@/components/layout/Layout';
 import Home from '@/pages/Home';
+import Accessibility from '@/pages/Accessibility';
 import Library from '@/pages/Library';
 import Glossary from '@/pages/Glossary';
 import Books from '@/pages/Books';
@@ -107,6 +108,7 @@ const AuthenticatedApp = () => {
       <Route path="/reset-password" element={<ResetPassword />} />
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
+        <Route path="/accessibility" element={<Accessibility />} />
         <Route path="/learn" element={<Learn />} />
         <Route path="/learn/:slug" element={<LearningPathDetail />} />
         <Route path="/library" element={<Library />} />
